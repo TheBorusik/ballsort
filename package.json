@@ -1,6 +1,6 @@
 {
   "name": "hype_ballsort_app",
-  "version": "0.0.1",
+  "version": "0.0.20261221162600",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$hype_ballsort_app",
     "$hype_ballsort",
@@ -123,9 +127,5 @@
     "$mol_type_pick",
     "$mol_type_keys_extract",
     "$mol_type_keys"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
