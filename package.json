@@ -1,6 +1,6 @@
 {
   "name": "hype_ballsort_app",
-  "version": "0.0.20261230144718",
+  "version": "0.0.20261231145818",
   "exports": {
     "node": {
       "import": "./node.mjs",
